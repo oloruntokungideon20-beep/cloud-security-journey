@@ -8,6 +8,11 @@ School kept me busy, but I'm back to sharing my learning journey!
 - Made a folder inside it and uploaded an image (Standard storage class)
 - Checked the Permissions tab and saw that Block all public access is ON by default, so my bucket stays private unless I choose otherwise
 
+![Bucket created](01-bucket-created.jpg)
+![Folder upload](02-folder-upload.jpg)
+![Block public access on](03-block-public-access.jpg)
+![No bucket policy](04-no-bucket-policy.jpg)
+
  What stands out to me as someone building toward cloud security:
 • Public access should be an intentional exception, not an accident—Block Public Access acts as a strong guardrail against misconfigured bucket policies or ACLs.
 • Good security goes beyond just keeping a bucket private: least-privilege IAM and bucket policies, encryption in transit (HTTPS/TLS) and at rest, and logging/auditing (like CloudTrail and AWS Config) all work together.
