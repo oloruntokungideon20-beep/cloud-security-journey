@@ -11,3 +11,13 @@
  I created a MySQL database on Amazon RDS in eu-north-1 and reviewed its settings.
 ## Security Takeaway
  What stood out to me from a security angle: my instance is not publicly accessible and its storage is encrypted.
+## Screenshots
+
+### Database created
+![RDS database](rds-database.jpeg)
+
+### Configuration (encryption enabled)
+![RDS configuration](rds-configuration.jpeg)
+
+### Connectivity (not publicly accessible)
+![RDS connectivity](rds-connectivity.jpeg)
