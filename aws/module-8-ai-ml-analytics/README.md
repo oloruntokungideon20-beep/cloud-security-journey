@@ -29,6 +29,8 @@ Turning raw data into decisions (clinical trials, lending risk, insurance).
 - Storage: Amazon S3 data lakes
 - Cataloguing: AWS Glue Data Catalog
 ## PUTTING IT TOGETHER 
+<img width="1241" height="887" alt="image" src="https://github.com/user-attachments/assets/cf496fe8-0444-4fe3-b7d9-afa3bafcc934" />
+
 Think of an e-commerce recommendation pipeline:
 DynamoDB (customer data) → Kinesis Data Streams → Data Firehose + Lambda (converts JSON to CSV) → S3 (data lake) → AWS Glue (cataloguing) → Athena (querying) → SageMaker AI (trains the recommendation model).
 ## Security takeaway:
